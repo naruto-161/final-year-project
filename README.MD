@@ -8,9 +8,9 @@ This document explains how to configure and run the Backend, Frontend, Testing, 
 
 Make sure the following versions are installed:
 
-- Python 3.13.1 or higher
-- Node.js 20.19.4 or higher
-- npm 11.8.0 or higher
+* Python 3.13.1 or higher
+* Node.js 20.19.4 or higher
+* npm 11.8.0 or higher
 
 Check versions:
 
@@ -29,7 +29,6 @@ npm -v
 This project requires **FFmpeg** for audio decoding and conversion (used by the Backend).
 
 Download from:
-
 [https://ffmpeg.org/download.html](https://ffmpeg.org/download.html)
 
 After installation, verify:
@@ -38,39 +37,43 @@ After installation, verify:
 ffmpeg -version
 ```
 
-If the version details are displayed, installation was successful.
-
-Make sure FFmpeg is added to your system PATH so it can be accessed from the terminal.
+Make sure FFmpeg is added to your system PATH.
 
 ---
 
 # Backend (FastAPI)
 
-## 1. Navigate to project root
+## 1. Navigate to backend directory
 
 ```powershell
 cd path\to\Final Year Project\backend
 ```
 
-## 2. Activate virtual environment
+## 2. Create virtual environment
+
+```powershell
+python -m venv venv
+```
+
+## 3. Activate virtual environment
 
 ```powershell
 venv\Scripts\activate
 ```
 
-## 3. Install dependencies
+## 4. Install dependencies
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-## 4. Run server
+## 5. Run server
 
 ```powershell
 uvicorn app.main:app --reload
 ```
 
-## 5. Access backend
+## 6. Access backend
 
 API Base URL:
 
@@ -120,19 +123,25 @@ This module tests the ASR WebSocket endpoint from the backend.
 cd path\to\Final Year Project\testing
 ```
 
-## 2. Activate virtual environment
+## 2. Create virtual environment
+
+```powershell
+python -m venv venv
+```
+
+## 3. Activate virtual environment
 
 ```powershell
 venv\Scripts\activate
 ```
 
-## 3. Install dependencies
+## 4. Install dependencies
 
 ```powershell
 pip install -r requirements.txt
 ```
 
-## 4. Run test script
+## 5. Run test script
 
 ```powershell
 python test_ws.py
@@ -151,15 +160,13 @@ To run training:
 1. Open the `.ipynb` file in Google Colab.
 2. Execute cells sequentially.
 
-Training does not run locally by default; it is designed for Google Colab.
+Training is designed for Google Colab and does not run locally by default.
 
 ---
 
 ## Live Demo
 
-```
-https://rt-stt.vercel.app/
-```
+[https://rt-stt.vercel.app](https://rt-stt.vercel.app)
 
 Open this URL in a browser to access the live application.
 
